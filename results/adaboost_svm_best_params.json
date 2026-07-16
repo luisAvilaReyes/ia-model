@@ -1,0 +1,6 @@
+{
+  "adaboost__n_estimators": 200,
+  "adaboost__learning_rate": 1.5,
+  "adaboost__estimator__gamma": "scale",
+  "adaboost__estimator__C": 10
+}

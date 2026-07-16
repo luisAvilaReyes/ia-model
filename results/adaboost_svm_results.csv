@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,confusion_matrix
+AdaBoost+SVM,0.8825,0.2581,0.9412,0.4051,0.9105,"[[337, 46], [1, 16]]"

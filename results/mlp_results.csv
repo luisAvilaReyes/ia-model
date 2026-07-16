@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,confusion_matrix
+MLP,0.9675,0.6111,0.6471,0.6286,0.9868,"[[376, 7], [6, 11]]"

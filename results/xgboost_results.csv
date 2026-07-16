@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,confusion_matrix
+XGBoost,0.9975,1.0,0.9412,0.9697,0.9846,"[[383, 0], [1, 16]]"

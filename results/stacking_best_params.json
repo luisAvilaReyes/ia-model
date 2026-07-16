@@ -1,0 +1,4 @@
+{
+  "stacking__passthrough": false,
+  "stacking__final_estimator__C": 0.1
+}

@@ -1,0 +1,9 @@
+{
+  "mlp__max_iter": 300,
+  "mlp__learning_rate_init": 0.01,
+  "mlp__hidden_layer_sizes": [
+    128
+  ],
+  "mlp__alpha": 0.001,
+  "mlp__activation": "relu"
+}
